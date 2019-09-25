@@ -1,16 +1,7 @@
 Welcome to the my-works wiki!
 <!DOCTYPE html>
 <html>
-<head>
-	<title></title>
-	<link rel="stylesheet" type="text/css" href="Resume.css"/>
-</head>
-<style>
-	p
-	{
-		border:5px solid green
-	}
-</style>
+
 <p>
 <body>
 	<div class="header">
