@@ -13,13 +13,7 @@ Welcome to the my-works wiki!
 	</div>
 	</center>
 	
-	<h3>SARATH KUMAR S</h3>
 	
-	<h5>THIRUVALLA, KERALA</h5>
-    <H5>sarathkumar1201@gmail.com</H5>
-    <h5>Contact No : 9495192654</h5><hr>
-</div>
- <div class="abc"> 
     <h2>
     	<div style="background-color:black;color:white;padding:05px;">
     	<u> CAREER OBJECTIVE</u> 
