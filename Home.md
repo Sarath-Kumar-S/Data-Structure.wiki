@@ -36,85 +36,8 @@ Welcome to the my-works wiki!
     		<h3>To succeed in an environment of growth and excellence and earn a job which provides me job Satistaction and self development and help me achieve <br> personal as well as organisation goals.</h3>
     	
     	
-    		<h2>
-
-
-    			<div style="background-color:black;color:white;padding:05px;">
-    				<u>ACADEMIC QUALIFICATION</u></h2>
-    	  </div>
-    			
-    
-    		<div class="hai">
-    	  
-    	  	<table border = 5 width= 1332>
-    		<tr bgcolor="#B0C4DE">
-    
-    			<th>QUALIFICATION</th>
-    			<th>BOARD/UNIVERSITY</th>
-    			<th>SCHOOL/COLLEGE</th>
-    			<th>YEAR OF PASSING</th>
-    			<th>MARKS</th>
     		
-    		</tr>
-    		<tr bgcolor="#B0E0E6">
-    			<th>10th </th>
-    			<th>CBSE</th>
-    			<th>Christ School</th>
-    			<th>2016</th>
-    			<th>95%</th>
-    		</tr>
-    		<tr bgcolor="#B0E0E6">
-    			<th>12th</th>
-    			<th>CBSE</th>
-    			<th>Christ School</th>
-    			<th>2018</th>
-    			<th>92%</th>
-    		</tr>
-    		<tr bgcolor="#B0E0E6">
-    			<th>Btech</th>
-    			<th>KTU</th>
-    			<th>CEC</th>
-    			<th>2018-PRESENT</th>
-    			<th>-</th>
-    		</tr>
-    	</table>
-    </div>
-    	<div class="abc">
-    	<h2>
-
-    		<div style="background-color:black;color:white;padding:05px;">
-    		    			<u>STRENGTH</u>
-    	</h2>
-    	<ul>
-    		 <h3>
-    		 	<b>
-    		 		<li> Good communication and inter-personal skill</li>
-    		 		<li>Focused and confident with positive attitude</li>
-    		 		<li>Self Motivated</li>
-    		 	</b>
-    		 </h3>
-    	</ul>
-    	<h2>
-    		<div style="background-color:black;color:white;padding:05px;">
-    		<u>Personal Details</u>
-    		</h2>
-    			<ul>
-    				 <b>
-    				 	<h3>
-    				 		<li>Name : Sarath Kumar S</li>
-    				 		<li>Married : No</li>
-    				 		<li>Hobbies : </li>
-    				 		     <ul>
-    				 		     	<li>Reading</li>
-    				 		     	<li>Chess</li>
-    				 		     </ul>
-
-    				 	</h3>
-    				 </b>
-    			</ul>
-    	
-    	</h2>
-   
+  
 </body>
 </p>
 </html>
